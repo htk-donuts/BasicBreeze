@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <h1>BasicBreeze</h1>
+
+  <div class="glass">
+    <h2>Add New</h2>
+    <form id="auth-form">
+      <input type="text" id="domain" placeholder="example.com" required>
+      <input type="text" id="username" placeholder="Username" required>
+      <input type="password" id="password" placeholder="Password" required>
+      <button type="submit">Add</button>
+    </form>
+  </div>
+
+  <div class="glass">
+    <h2>Saved</h2>
+    <ul id="entry-list"></ul>
+  </div>
+
+  <script src="popup.js" type="module"></script>
+</body>
+</html>
